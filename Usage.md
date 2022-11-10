@@ -1,5 +1,6 @@
 In order to access the `Resource`s from the library, merge the theme into your `Application.ResourceDictionary`.
 
+## Merge `ResourceDictionary`
 ```xaml
 
 <?xml version = "1.0" encoding = "UTF-8" ?>
@@ -47,3 +48,45 @@ The `DefaultTheme`
 At the moment there is a bug for .NET MAUI libraries which does not make the `StaticResource`s available in InteliSense.
 https://github.com/dotnet/maui/issues/10112
 It's recommended to include the whole project into your app, not the nuget.
+
+## Implement fonts
+All used fonts are available from the SharedFonts.Fonts property.
+
+```cs
+public class SharedFonts
+    {
+        #region Properties
+        public static Dictionary<string, string> Fonts = new()
+        {
+            { "FontAwesome5Brands.otf", "FontAwesome5Brands" },
+            { "FontAwesome5Regular.otf", "FontAwesome5Regular" },
+            { "FontAwesome5Solid.otf", "FontAwesome5Solid" },
+            { "materialdesignicons-webfont.ttf", "MaterialDesignIcons" },
+            { "Montserrat-Bold.ttf", "MontserratBold" },
+            { "Montserrat-Medium.ttf", "MontserratMedium" },
+            { "Montserrat-Regular.ttf", "MontserratRegular" },
+            { "Montserrat-SemiBold.ttf", "MontserratSemiBold" },
+            { "UIFontIcons.ttf", "UIFontIcons" },
+        };
+        #endregion
+    }
+```
+
+In order to register all shared fonts, add following function to the MauiAppBuilder. Note! Don't forget to add the fonts also to your main MAUI app! [Fonts](https://github.com/AndreasReitberger/SharedMauiXamlStyles/tree/main/source/SharedMauiXamlStylesLibrary/SharedMauiXamlStylesLibrary/Resources/Fonts)
+
+```cs
+public static MauiApp CreateMauiApp()
+{
+    MauiAppBuilder builder = MauiApp.CreateBuilder();
+    builder
+        .UseMauiApp<App>()
+        .UseMauiApp<App>().UseMauiCommunityToolkit()
+        .ConfigureFonts(fonts =>
+        {
+            // Your used fonts
+            fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+        })
+        // Shared fonts (for list of used fonts, see above)
+        .RegisterSharedFonts();
+}
+```
