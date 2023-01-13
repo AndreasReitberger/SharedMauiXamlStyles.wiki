@@ -30,8 +30,6 @@ The `DefaultTheme`
     xmlns:shared="clr-namespace:AndreasReitberger.Shared;assembly=SharedMauiXamlStylesLibrary"
     >
     <ResourceDictionary.MergedDictionaries>
-        <shared:DefaultTheme/>
-        <!-- Override colors -->
         <ResourceDictionary Source="/Themes/DefaultColors.xaml" />
         <!-- Item Templates -->
         <ResourceDictionary Source="/Themes/ItemTemplates/ListViewGroupHeaderTemplates.xaml" />
@@ -40,6 +38,9 @@ The `DefaultTheme`
         <!-- Additional Control Styles -->
         <ResourceDictionary Source="/Themes/Controls/Core/SearchableListView.xaml" />
         <ResourceDictionary Source="/Themes/Controls/Syncfusion/SfBusyIndicator.xaml" />
+
+        <!-- Override colors -->
+        <shared:DefaultTheme/>
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>
 ```
@@ -72,7 +73,8 @@ public class SharedFonts
     }
 ```
 
-In order to register all shared fonts, add following function to the MauiAppBuilder. Note! Don't forget to add the fonts also to your main MAUI app! [Fonts](https://github.com/AndreasReitberger/SharedMauiXamlStyles/tree/main/source/SharedMauiXamlStylesLibrary/SharedMauiXamlStylesLibrary/Resources/Fonts)
+In order to initialize the style library and to register all shared fonts, add following function to the MauiAppBuilder.
+Used [Fonts](https://github.com/AndreasReitberger/SharedMauiXamlStyles/tree/main/source/SharedMauiXamlStylesLibrary/SharedMauiXamlStylesLibrary/Resources/Fonts)
 
 ```cs
 public static MauiApp CreateMauiApp()
@@ -83,10 +85,11 @@ public static MauiApp CreateMauiApp()
         .UseMauiApp<App>().UseMauiCommunityToolkit()
         .ConfigureFonts(fonts =>
         {
-            // Your used fonts
+            // Your own used fonts
             fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
         })
-        // Shared fonts (for list of used fonts, see above)
-        .RegisterSharedFonts();
+        // Initializes library and shared fonts (for list of used fonts, see above)
+        ..InitializeSharedMauiStyles()
+       ;
 }
 ```
