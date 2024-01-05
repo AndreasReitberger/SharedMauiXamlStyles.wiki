@@ -1,0 +1,35 @@
+With version `1.2.3` we changed the naming format for our style keys to a more readable syntax.
+
+`Style.[Core/Syncfusion].[Control].[StyleName]`
+
+For instance, some style keys.
+
+`Style.Core.Label.Icon.MaterialDesign`
+This is a `Core` style for the `Label` control. It uses an `IconFont` from `MaterialDesigns`.
+
+```xaml
+<Style x:Key="Style.Core.Label.Icon.MaterialDesign" TargetType="Label" BasedOn="{StaticResource Style.Core.Label.Icon}">
+    <Setter Property="FontFamily" Value="{StaticResource MaterialDesignIcons}" />
+    <Setter Property="FontSize" Value="Large"/>
+    <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource Black}}"/>
+    <Setter Property="LineHeight" Value="{OnPlatform Default=1.25, iOS=-1}"/>
+</Style>
+```
+
+## Migration
+If you want to migrate, search and replace the old keys with the new keys.
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.Label.Default                               | LabelStyle                                             |
+| Style.Core.Label.Icon                                  | IconLabelStyle                                         |
+| Style.Core.Label.Icon.MaterialDesign                   | MaterialFontFamilyIconLabelStyle                       |
+| Style.Core.Label.GroupingHeader                        | GroupingHeaderLabelStyle                               |
+| Style.Core.Label.Small                                 | SmallLabelStyle                                        |
+| Style.Core.Label.VerySmall                             | VerySmallLabelStyle                                    |
+| Style.Core.Label.Medium                                | MediumLabelStyle                                       |
+| Style.Core.Label.Primary                               | PrimaryLabelStyle                                      |
+| Style.Core.Label.IconSettings.MaterialDesign           | MaterialSettingsIconLabelStyle                         |
+| Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
+| Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
+
