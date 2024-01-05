@@ -33,3 +33,5 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
 
+
+List will be continued...
