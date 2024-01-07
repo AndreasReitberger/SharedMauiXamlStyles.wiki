@@ -34,7 +34,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
 
-###ItemTemplates
+### ItemTemplates
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | DataTemplate.Syncfusion.Swipe.Delete                   | DeleteGestureSwipeTemplate                             |
@@ -43,7 +43,27 @@ If you want to migrate, search and replace the old keys with the new keys.
 | DataTemplate.Syncfusion.Swipe.Print3dView              | PrintViewGestureSwipeTemplate                          |
 | DataTemplate.Syncfusion.Swipe.ViewDelete               | ViewDeleteGestureSwipeTemplate                         |
 | DataTemplate.Syncfusion.Swipe.ExecuteEdit              | ExecuteEditGestureSwipeTemplate                        |
-
-
+| DataTemplate.Syncfusion.Swipe.Edit                     | EditGestureSwipeTemplate                               |
+| DataTemplate.Syncfusion.Swipe.View                     | ViewGestureSwipeTemplate                               |
+| DataTemplate.Syncfusion.Swipe.Execute                  | ExecuteGestureSwipeTemplate                            |
+| DataTemplate.Syncfusion.Swipe.EditExport               | EditExportGestureSwipeTemplate                         |
+| DataTemplate.Syncfusion.Swipe.DeleteEditView           | DeleteEditViewGestureSwipeTemplate                     |
+| DataTemplate.Syncfusion.Swipe.ViewEdit                 | ViewEditGestureSwipeTemplate                           |
+| DataTemplate.Syncfusion.Swipe.ViewEditDelete           | ViewEditDeleteGestureSwipeTemplate                     |
+| DataTemplate.Syncfusion.Swipe.DuplicateEditDelete      | DuplicateEditDeleteGestureSwipeTemplate                |
+| DataTemplate.Core.ThemeColorInfo.Enhanced              | DefaultThemeColorInfoItemTemplate                      |
+| DataTemplate.Core.TutorialStep.Default                 | TutorialStepItemTemplate                               |
+| DataTemplate.Core.ProVersionFeature.Default            | ProFeatureItemTemplate                                 |
+| DataTemplate.Syncfusion.ProVersionFeature.Default      | ProFeatureItemTemplate                                 |
+| DataTemplate.Core.AppEvent.Default                     | AppEventTemplate                                       |
+| DataTemplate.Core.LocalizationInfo.Default             | LanguageItemTemplate                                   |
+| DataTemplate.Core.LocalizationInfo.Selected            | LanguageSelectedItemTemplate                           |
+| DataTemplate.Core.ChangelogInfo.Default                | ChangelogItemTemplate                                  |
+| DataTemplate.Core.ChangeInfo.Default                   | ChangeInfoItemTemplate                                 |
+| DataTemplate.Core.ThemeColorInfo.Default               | DefaultThemeColorInfoListViewItemTemplate              |
+| DataTemplate.Core.ColorInfo.Default                    | ColorInfoListViewItemTemplate                          |
+| DataTemplate.Core.Header.Group                         | GroupHeaderTemplate                                    |
+| DataTemplate.Syncfusion.Header.Group                   | GroupHeaderSyncfusionTemplate                          |
+| DataTemplate.Core.Flyout.Default                       | DefaultFlyoutTemplate                                  |
 
 List will be continued...
