@@ -17,6 +17,7 @@ This is a `Core` style for the `Label` control. It uses an `IconFont` from `Mate
 ```
 
 ## Migration
+### Styles
 If you want to migrate, search and replace the old keys with the new keys.
 
 | New key                                                | Old Key                                                | 
@@ -32,6 +33,17 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.IconSettings.MaterialDesign           | MaterialSettingsIconLabelStyle                         |
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
+
+###ItemTemplates
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| DataTemplate.Syncfusion.Swipe.Delete                   | DeleteGestureSwipeTemplate                             |
+| DataTemplate.Syncfusion.Swipe.EditDelete               | EditDeleteGestureSwipeTemplate                         |
+| DataTemplate.Syncfusion.Swipe.Print3d                  | PrintGestureSwipeTemplate                              |
+| DataTemplate.Syncfusion.Swipe.Print3dView              | PrintViewGestureSwipeTemplate                          |
+| DataTemplate.Syncfusion.Swipe.ViewDelete               | ViewDeleteGestureSwipeTemplate                         |
+| DataTemplate.Syncfusion.Swipe.ExecuteEdit              | ExecuteEditGestureSwipeTemplate                        |
+
 
 
 List will be continued...
