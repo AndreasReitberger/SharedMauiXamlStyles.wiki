@@ -30,9 +30,26 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.VerySmall                             | VerySmallLabelStyle                                    |
 | Style.Core.Label.Medium                                | MediumLabelStyle                                       |
 | Style.Core.Label.Primary                               | PrimaryLabelStyle                                      |
+| Style.Core.Label.Link                                  | LinkLabelStyle                                         |
 | Style.Core.Label.IconSettings.MaterialDesign           | MaterialSettingsIconLabelStyle                         |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
+| Style.Core.BoxView.Separator                           | SeparatorStyle                                         |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.Shell.Default                               | DefaultShellStyle                                      |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.ContentPage.Default                         | DefaultPageStyle                                       |
+
 
 ### ItemTemplates
 | New key                                                | Old Key                                                | 
