@@ -30,12 +30,43 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.VerySmall                             | VerySmallLabelStyle                                    |
 | Style.Core.Label.Medium                                | MediumLabelStyle                                       |
 | Style.Core.Label.Primary                               | PrimaryLabelStyle                                      |
+| Style.Core.Label.Headline                              | HeadlineLabelStyle                                     |
+| Style.Core.Label.HeadlinePrimary                       | PrimaryHeadlineLabelStyle                              |
+| Style.Core.Label.TitleView                             | TitleViewHeadlineLabelStyle                            |
+| Style.Core.Label.Settings                              | SettingsLabelStyle                                     |
+| Style.Core.Label.Warning                               | WarningLabelStyle                                      |
 | Style.Core.Label.Link                                  | LinkLabelStyle                                         |
 | Style.Core.Label.IconSettings.MaterialDesign           | MaterialSettingsIconLabelStyle                         |
+| Style.Core.Label.Icon.MaterialDesign                   | MaterialFontFamilyIconLabelStyle                       |
+| Style.Core.Label.Icon.MaterialDesign.TextInputLayout   | TextInputLayoutMaterialIconLabelStyle                  |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.Span.Icon.MaterialDesign                    | MaterialFontIconSpanStyle                              |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.Button.Icon                                 | IconButtonStyle                                        |
+| Style.Core.Button.Default                              | DefaultButtonStyle                                     |
+| Style.Core.Button.RoundedLong                          | RoundedLongButtonStyle                                 |
+| Style.Core.Button.Link                                 | LinkButtonStyle                                        |
+| Style.Core.Button.LinkRound                            | LinkRoundButtonStyle                                   |
+| Style.Core.Button.Icon.MaterialDesign                  | MaterialDesignIconButtonStyle                          |
+| Style.Core.Button.IconRound.MaterialDesign             | RoundMaterialDesignIconButtonStyle                     |
+| Style.Core.Button.IconPrimary.MaterialDesign           | PrimaryMaterialDesignIconButtonStyle                   |
+
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
+| Style.Core.StackLayout.Modal                           | VerticalModalInputPageStackLayoutStyle                 |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.Grid.Default                                | DefaultGridStyle                                       |
+| Style.Core.Grid.Settings                               | DefaultSettingsGridStyle                               |
+| Style.Core.Grid.ShellTitleView                         | ShellTitleViewGridStyle                                |
+| Style.Core.TapAnimationGrid.Default                    | DefaultTapAnimationGridStyle                           |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -49,7 +80,26 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.ContentPage.Default                         | DefaultPageStyle                                       |
+| Style.Core.ContentPage.Modal                           | ModalPageStyle                                         |
 
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfTabView.Default                     | DefaultSfTabViewStyle                                  |
+| Style.Syncfusion.SfTabItem.Icon.MaterialDesign         | MaterialIconSfTabViewItemStyle                         |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfAccordion.Default                   | DefaultSfAccordionStyle                                |
+| Style.Syncfusion.AccordionItem.Default                 | DefaultSfAccordionItemStyle                            |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfChipGroup.Default                   | DefaultSfChipGroupStyle                                |
+| Style.Syncfusion.SfChip.Default                        | DefaultSfChipStyle                                     |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SearchableListView.Default            | DefaultSfListViewStyle                                 |
 
 ### ItemTemplates
 | New key                                                | Old Key                                                | 
