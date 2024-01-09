@@ -32,6 +32,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.Primary                               | PrimaryLabelStyle                                      |
 | Style.Core.Label.Headline                              | HeadlineLabelStyle                                     |
 | Style.Core.Label.HeadlinePrimary                       | PrimaryHeadlineLabelStyle                              |
+| Style.Core.Label.HeadlinePrimary                       | PrimaryHeaderLabelStyle                                |
 | Style.Core.Label.TitleView                             | TitleViewHeadlineLabelStyle                            |
 | Style.Core.Label.Settings                              | SettingsLabelStyle                                     |
 | Style.Core.Label.Warning                               | WarningLabelStyle                                      |
@@ -66,10 +67,17 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Button.RoundedLong                          | RoundedLongButtonStyle                                 |
 | Style.Core.Button.Link                                 | LinkButtonStyle                                        |
 | Style.Core.Button.LinkRound                            | LinkRoundButtonStyle                                   |
+| Style.Core.Button.LoginGoogle                          | GoogleLoginButtonStyle                                 |
 | Style.Core.Button.Icon.MaterialDesign                  | MaterialDesignIconButtonStyle                          |
 | Style.Core.Button.IconRound.MaterialDesign             | RoundMaterialDesignIconButtonStyle                     |
 | Style.Core.Button.IconPrimary.MaterialDesign           | PrimaryMaterialDesignIconButtonStyle                   |
 
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.BorderlessEntry.Default                     | DefaultBorderlessEntry                                 |
+| Style.Core.BorderlessEntry.Password                    | PasswordBorderlessEntryStyle                           |
+| Style.Core.Entry.Default                               | DefaultEntryStyle                                      |
+| Style.Core.Entry.Password                              | PasswordEntryStyle                                     |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -88,7 +96,9 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
+| Style.Core.Border.CardView                             | CardViewBorderStyle                                    |
 | Style.Core.Border.PanelCardView                        | PanelCardViewBorderStyle                               |
+| Style.Core.Border.MinimalPanelCardView                 | MinimalPanelCardViewBorderStyle                        |
 | Style.Core.Border.BrightMinimalPanelCardView           | BrightMinimalPanelCardViewBorderStyle                  |
 | Style.Core.BoxView.Separator                           | SeparatorStyle                                         |
 
@@ -104,6 +114,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SfTabView.Default                     | DefaultSfTabViewStyle                                  |
+| Style.Syncfusion.SfTabItem.Default                     | DefaultSfTabViewItemStyle                              |
 | Style.Syncfusion.SfTabItem.Icon.MaterialDesign         | MaterialIconSfTabViewItemStyle                         |
 
 | New key                                                | Old Key                                                | 
@@ -113,12 +124,34 @@ If you want to migrate, search and replace the old keys with the new keys.
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfBadgeView.Default                   | DefaultBadgeViewStyle                                  |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SfChipGroup.Default                   | DefaultSfChipGroupStyle                                |
 | Style.Syncfusion.SfChip.Default                        | DefaultSfChipStyle                                     |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfNumericEntry.Default                | NumericEntryStyle                                      |
+| Style.Syncfusion.SfNumericEntry.Transparent            | TransparentNumericTextboxStyle                         |
+| Style.Syncfusion.SfNumericEntry.Currency               | CurrencySfNumericEntryStyle                            |
+| Style.Syncfusion.SfNumericEntry.Percent                | PercentageSfNumericEntryStyle                          |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SearchableListView.Default            | DefaultSfListViewStyle                                 |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfTextInputLayout.Default             | DefaultSfTextInputLayoutStyle                          |
+| Style.Syncfusion.SfTextInputLayout.Default             | DefaultTextInputLayoutStyle                            |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfCartesianChart.Default              | NumericOnlySfCartesianChartStyle                       |
+
+
 
 ### ItemTemplates
 | New key                                                | Old Key                                                | 
