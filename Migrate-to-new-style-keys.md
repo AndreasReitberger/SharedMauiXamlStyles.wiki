@@ -39,6 +39,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.IconSettings.MaterialDesign           | MaterialSettingsIconLabelStyle                         |
 | Style.Core.Label.Icon.MaterialDesign                   | MaterialFontFamilyIconLabelStyle                       |
 | Style.Core.Label.Icon.MaterialDesign.TextInputLayout   | TextInputLayoutMaterialIconLabelStyle                  |
+| Style.Core.Label.IconPrimary.MaterialDesign            | PrimaryMaterialFontFamilyIconLabelStyle                |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
