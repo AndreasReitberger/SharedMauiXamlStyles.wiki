@@ -40,10 +40,24 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.Icon.MaterialDesign                   | MaterialFontFamilyIconLabelStyle                       |
 | Style.Core.Label.Icon.MaterialDesign.TextInputLayout   | TextInputLayoutMaterialIconLabelStyle                  |
 | Style.Core.Label.IconPrimary.MaterialDesign            | PrimaryMaterialFontFamilyIconLabelStyle                |
+| Style.Core.Label.IconSmall.MaterialDesign              | MaterialFontFamilyIconSmallLabelStyle                  |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.Span.Icon.MaterialDesign                    | MaterialFontIconSpanStyle                              |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.CheckBox.Default                            | DefaultCheckBoxStyle                                   |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.MultiSelectComboBox.Default           | DefaultComboBoxStyle                                   |
+| Style.Syncfusion.SfComboBox.Default                    | DefaultComboBoxStyle                                   |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Core.ActivityIndicator.Default                   | DefaultActivityIndicator                               |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -60,18 +74,22 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.StackLayout.Header                          | StackLayoutHeaderStyle                                 |
-| Style.Core.StackLayout.Modal                           | VerticalModalInputPageStackLayoutStyle                 |
+| Style.Core.StackLayout.Modal                           | ModalInputPageStackLayoutStyle                         |
+| Style.Core.VerticalStackLayout.Modal                   | VerticalModalInputPageStackLayoutStyle                 |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.Grid.Default                                | DefaultGridStyle                                       |
 | Style.Core.Grid.Settings                               | DefaultSettingsGridStyle                               |
 | Style.Core.Grid.ShellTitleView                         | ShellTitleViewGridStyle                                |
+| Style.Core.Grid.Warning                                | WarningGridStyle                                       |
 | Style.Core.TapAnimationGrid.Default                    | DefaultTapAnimationGridStyle                           |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Core.Border.Profile                              | ProfileBorderStyle                                     |
+| Style.Core.Border.PanelCardView                        | PanelCardViewBorderStyle                               |
+| Style.Core.Border.BrightMinimalPanelCardView           | BrightMinimalPanelCardViewBorderStyle                  |
 | Style.Core.BoxView.Separator                           | SeparatorStyle                                         |
 
 | New key                                                | Old Key                                                | 
