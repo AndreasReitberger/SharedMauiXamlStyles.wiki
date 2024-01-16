@@ -42,6 +42,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Label.Icon.MaterialDesign.TextInputLayout   | TextInputLayoutMaterialIconLabelStyle                  |
 | Style.Core.Label.IconPrimary.MaterialDesign            | PrimaryMaterialFontFamilyIconLabelStyle                |
 | Style.Core.Label.IconSmall.MaterialDesign              | MaterialFontFamilyIconSmallLabelStyle                  |
+| Style.Core.Label.Error                                 | ErrorLabelStyle                                        |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -92,6 +93,8 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Grid.ShellTitleView                         | ShellTitleViewGridStyle                                |
 | Style.Core.Grid.Warning                                | WarningGridStyle                                       |
 | Style.Core.TapAnimationGrid.Default                    | DefaultTapAnimationGridStyle                           |
+| Style.Core.Grid.Panel                                  | PanelGridStyle                                         |
+| Style.Core.Grid.Panel.Modal                            | ModalPanelGridStyle                                    |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -151,6 +154,9 @@ If you want to migrate, search and replace the old keys with the new keys.
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SfCartesianChart.Default              | NumericOnlySfCartesianChartStyle                       |
 
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfDateTimePicker.Default             | DefaultSfDateTimePickerStyle                           |
 
 
 ### ItemTemplates
