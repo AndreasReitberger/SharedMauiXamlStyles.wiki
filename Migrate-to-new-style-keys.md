@@ -72,6 +72,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Button.Icon.MaterialDesign                  | MaterialDesignIconButtonStyle                          |
 | Style.Core.Button.IconRound.MaterialDesign             | RoundMaterialDesignIconButtonStyle                     |
 | Style.Core.Button.IconPrimary.MaterialDesign           | PrimaryMaterialDesignIconButtonStyle                   |
+| Style.Core.Button.IconRound.EmergencyStop              | RoundEmergencyStopIconButtonStyle                      |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -104,6 +105,8 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Border.MinimalPanelCardView                 | MinimalPanelCardViewBorderStyle                        |
 | Style.Core.Border.BrightMinimalPanelCardView           | BrightMinimalPanelCardViewBorderStyle                  |
 | Style.Core.BoxView.Separator                           | SeparatorStyle                                         |
+| Style.Core.Border.Circle                               | CircleBorderStyle                                      |
+| Style.Core.Border.MenuSeparator                        | MenuSeparatorBorderStyle                               |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -117,8 +120,10 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SfTabView.Default                     | DefaultSfTabViewStyle                                  |
+| Style.Syncfusion.SfTabView.Default                     | TabViewDefaultStyle                                    |
 | Style.Syncfusion.SfTabItem.Default                     | DefaultSfTabViewItemStyle                              |
 | Style.Syncfusion.SfTabItem.Icon.MaterialDesign         | MaterialIconSfTabViewItemStyle                         |
+| Style.Syncfusion.SfTabItem.Icon.MaterialDesign         | MaterialIconTabViewItemStyle                           |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -144,6 +149,13 @@ If you want to migrate, search and replace the old keys with the new keys.
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
 | Style.Syncfusion.SearchableListView.Default            | DefaultSfListViewStyle                                 |
+| Style.Syncfusion.SearchableListView.DeleteEdit         | ListViewDeleteEditGestureSwipeableStyle                |
+| Style.Syncfusion.SearchableListView.PrintDeleteView    | ListViewPrintDeleteViewGestureSwipeableStyle           |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfBusyIndicator.Loading               | LoadingBusyIndicatorStyle                              |
+| Style.Syncfusion.SfBusyIndicator.Connecting            | ConnectingBusyIndicatorStyle                           |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
@@ -156,7 +168,12 @@ If you want to migrate, search and replace the old keys with the new keys.
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
-| Style.Syncfusion.SfDateTimePicker.Default             | DefaultSfDateTimePickerStyle                           |
+| Style.Syncfusion.SfDateTimePicker.Default             | DefaultSfDateTimePickerStyle                            |
+
+| New key                                                | Old Key                                                | 
+| -------------------------------------------------------|:------------------------------------------------------:|
+| Style.Syncfusion.SfSlider.Default                      | DefaultSliderStyle                                     |
+| Style.Syncfusion.SfSlider.Primray                      | PrimraySliderStyle                                     |
 
 
 ### ItemTemplates
