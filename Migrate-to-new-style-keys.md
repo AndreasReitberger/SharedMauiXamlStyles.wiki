@@ -73,6 +73,7 @@ If you want to migrate, search and replace the old keys with the new keys.
 | Style.Core.Button.IconRound.MaterialDesign             | RoundMaterialDesignIconButtonStyle                     |
 | Style.Core.Button.IconPrimary.MaterialDesign           | PrimaryMaterialDesignIconButtonStyle                   |
 | Style.Core.Button.IconRound.EmergencyStop              | RoundEmergencyStopIconButtonStyle                      |
+| Style.Core.Button.IconRound                            | RoundIconButtonStyle                                   |
 
 | New key                                                | Old Key                                                | 
 | -------------------------------------------------------|:------------------------------------------------------:|
