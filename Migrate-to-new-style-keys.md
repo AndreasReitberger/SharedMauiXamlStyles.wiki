@@ -208,5 +208,6 @@ If you want to migrate, search and replace the old keys with the new keys.
 | DataTemplate.Core.Header.Group                         | GroupHeaderTemplate                                    |
 | DataTemplate.Syncfusion.Header.Group                   | GroupHeaderSyncfusionTemplate                          |
 | DataTemplate.Core.Flyout.Default                       | DefaultFlyoutTemplate                                  |
+| DataTemplate.Syncfusion.Header.Default                 | DefaultHeaderTemplate                                  |
 
 List will be continued...
